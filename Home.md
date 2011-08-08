@@ -1,1 +1,1 @@
-Welcome to the DIY wiki!
+Welcome to the CashMusic DIY wiki!
