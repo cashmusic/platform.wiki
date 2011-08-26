@@ -1,1 +1,1 @@
-Welcome to the CashMusic DIY wiki!
+Docs are here: http://cashmusic.github.com/DIY
