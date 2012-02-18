@@ -1,3 +1,5 @@
+We're not actively using the wiki for docs or planning, but it's handy for collecting links.
+
 ##Docs  
 http://cashmusic.github.com/DIY  
   
