@@ -1,3 +1,10 @@
-Docs are here: http://cashmusic.github.com/DIY
+##Docs  
+http://cashmusic.github.com/DIY  
+  
+##Public Disussion Forum
+http://help.cashmusic.org/discussions  
+We use this for planning as well as support  
 
-Public discussion forum (planning and support) is here: http://help.cashmusic.org/discussions
+##Knowledge Base  
+http://help.cashmusic.org/kb    
+Walk-throughs, articles, details
