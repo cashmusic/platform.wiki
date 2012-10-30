@@ -1,3 +1,9 @@
+The short version: when in doubt make things easy for others to understand.  
+
+This repository is on a team account, so we ask that contributors fork the repo and set up branches for any issues they are working on. Please comment in the issue and let us know you're working on it (if possible) and submit pull requests when things are ready for review/merge. For more, see the [Submitting and workingwith issues](https://github.com/cashmusic/platform/wiki/Submitting-and-working-with-issues) page.   
+
+We're not crazy strict with coding conventions, but we ask that you follow these guidelines as best you can. Please comment often and place an emphasis on legibility in your code. Making it easy for others to read is good for everyone.  
+
 ##PHP conventions
 When in doubt, code for legibility and easy adoption. Capitalization and CamelCase should be used for class names, camelCase starting with lowercase for function names, and variable names in all lowercase snake_case as descriptive as possible. 
 
