@@ -1,5 +1,6 @@
-We use github issues for all issue tracking, with a combination of milestones and tagging organizing things. The milestones line up with our roadmap, so not all bugs will have a milestone attached. The tags are set up like so:
+We use github issues for all issue tracking, with a combination of milestones and tagging organizing things. The milestones line up with our roadmap, so not all bugs will have a milestone attached. 
 
+##Tags
 * **priority** (1 - 4)  
   Every bug should be assigned a single priority, which should be used to measure the severity 
   of an issue within it's milestone. Issues without milestones are given a best guess priority 
