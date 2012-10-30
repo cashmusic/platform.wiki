@@ -1,6 +1,6 @@
 All the important links to get up and going in a hurry. Main organization site lives at http://cashmusic.org/
 
-###Docs  
+###Framework Docs  
 http://cashmusic.github.com/platform  
   
   
