@@ -6,6 +6,7 @@ Indentation has been kept simple — a single hard tab for each level, with curl
 So a simplified file will look something like:
 
 ```php
+<?php
 /**
  * Description
  *
@@ -29,6 +30,7 @@ So a simplified file will look something like:
         return $variable_name;
     }
 } // END class
+?>
 ```
 
 Each class should have a file of it's own.
