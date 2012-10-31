@@ -5,6 +5,16 @@ The controller and corresponding .htaccess file live in the main application fol
 
 The main controller scans /components/pages/controllers for page-level action controllers by filename. (Slashes transformed to underscores.) It matches as much of the requested URL as it can, finds the appropriate controller, and passes any additional slash-separated parameters to the controller in a $request_parameters array.
 
+So a call to:
+
+```
+https://mysite.com/cashmusic/admin/assets/edit/1
+```
+calls
+```
+/components/pages/controllers/assets_edit.php with $request_parameters[0] == 1
+```
+
 The page controller handles the request by parsing the parameters and any POST variables, sending any needed CASHRequests, then choosing a Mustache template from the /components/pages/views folder. That view is rendered with the data, and the entire thing is passed back to the main controller. 
 
 Here the main controller gets the UI template from the /ui folder and renders the final page to screen. We don't currently support multiple themes in the admin UI, but there's nothing stopping us. The default UI can be overwritten easily to re-skin the admin app, or we could even make it switch themes dynamically. 
