@@ -1,4 +1,4 @@
-Here are the docs for the CASH Music platform. I tried to write them with real depth, but hopefully in a way that doesn't totally bore you or make you crazy. 
+Here are the developer docs for the CASH Music platform. I tried to write them with real depth, but hopefully in a way that doesn't totally bore you or make you crazy. There are some less technical walkthroughs available at http://help.cashmusic.org/kb and http://blog.cashmusic.org — these are more intended to give a developer an idea of the shape of the platform and how we build it.
 
 ##Getting started
 * [**Platform overview**](https://github.com/cashmusic/platform/wiki/Platform-overview)
