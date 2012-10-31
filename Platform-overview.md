@@ -1,5 +1,7 @@
 The CASH Music platform is actually several independent pieces of software working together. The **core framework** can be run as a standalone PHP library, the **admin app** is a full-featured webapp that interacts with the core without directly touching the database or core logic, etc. 
 
+The goal of the platform is to provide compartmentalized functionality with a consistent data format and API — so each component works with that goal in mind.
+
 Everything is written in PHP with few requirements, making it suitable to run on shared hosting using PHP 5.2 and a choice of underlying databases. (We currently support MySQL and SQLite, but built on PDO we could conceivably expand that.) The reason for this choice is ubiquity. Well-written PHP is a powerful thing because it can run virtually anywhere, giving the power of the platform directly to anyone who wants it regardless of budget.
 
 All public-facing functionality (like email-for-download) is bundled as an **element** — a mini app that relies on the core framework to deliver deeper functionality and render it's views as embeds via PHP, JavaScript, or with a plugin like [our WordPress plugin](http://wordpress.org/extend/plugins/cash-music-platform-connection/). 
