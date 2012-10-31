@@ -24,7 +24,7 @@ We use github issues for all issue tracking, with a combination of milestones an
 
   
 ##Submitting a new issue
-Please be as detailed as possible and report as much specific information and context as possible. We're looking for things like:
+Anyone can submit a new issue if they find a bug in the platform, and it's easy. Just [**go here**](https://github.com/cashmusic/platform/issues/new) and fill out the form. Please be as detailed as possible and report as much specific information and context as possible. We're looking for things like:
 
 * error messages (if something's broken)
 * browser and version (if it's a javascript/markup issue)
