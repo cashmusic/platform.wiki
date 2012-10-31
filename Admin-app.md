@@ -22,5 +22,5 @@ Here the main controller gets the UI template from the /ui folder and renders th
 ##JavaScript
 While the admin works without JavaScript, the default UI relies on JavaScript to turn the entire admin into an AJAX application. This is key to future mobile webapp interfaces, which should run smoothly even as homescreen apps. Our scripts rely on jQuery and live in the /ui/default/assets/scripts/jquery.admin.js file. 
 
-#Mobile
+##Mobile
 Works, kinda-sorta, but we need to get better. There's a ticket for porting the admin app to Zurb's excellent Foundation framework, and mobile UI sketches just need to be scanned and uploaded. Word.
