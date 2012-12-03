@@ -7,6 +7,7 @@ Here are the developer docs for the CASH Music platform. I tried to write them w
 ##Diving a little deeper
 * [**Core framework**](https://github.com/cashmusic/platform/wiki/Core-framework)
 * [**Creating an element**](https://github.com/cashmusic/platform/wiki/Creating-an-element)
+* [**Creating a third-party connection**](https://github.com/cashmusic/platform/wiki/Creating-a-third-party-connection)
 * [**Admin app**](https://github.com/cashmusic/platform/wiki/Admin-app)
 
 #Helping to build the platform
