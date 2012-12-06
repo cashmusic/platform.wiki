@@ -75,7 +75,7 @@ class CASHMusicSeed extends SeedBase {
 	}
 
 	public static function handleRedirectReturn($data=false) {
-		// $data is the full $_GET object passed in, plus an extra parameter 
+		// $data is the full $_REQUEST array passed in, plus an extra parameter 
 		// called 'connections_base_uri' which is the full admin URL for the connections page
 
 		// return markup
