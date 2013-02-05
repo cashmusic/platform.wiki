@@ -1,4 +1,4 @@
-The core framework handles database access, security, settings, and most of the raw functionality needed by the CASH platform.
+The core framework handles database access, security, settings, and most of the raw functionality needed by the CASH platform. It's important to point out that the core framework is licensed with an LGPL license, while the rest of our code building on top of it is AGPL. 
 
 ##Basic CASHRequest->CASHResponse flow
 Two main classes, **CASHRequest** and **CASHResponse** drive most of the process, following a modified factory/worker pattern. The CASHRequest is instantiated with a cash_request_type, cash_action, and 
