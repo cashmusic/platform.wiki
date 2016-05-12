@@ -2,9 +2,9 @@ We've worked hard to pull all language from the CASH admin specifically to enabl
 
 ### WHAT THIS ENTAILS:  
 There are three places where all language is stored in the platform repo:
-/interfaces/admin/components/interface
-/interfaces/admin/components/text
-/framework/elements
+  - /interfaces/admin/components/interface
+  - /interfaces/admin/components/text
+  - /framework/elements
 
 The admin components have a folder corresponding to a two-character code for each language. ("en" for English, and so on.) For a translation you simply need to duplicate those folders, naming them for the two-letter code for the language you're work on. Each file is a JSON file that contains tiny bits of language that make up instructions, labels, or button text in the interface. (We can help you with JSON...it's easy to work with once you get familiar!)
 
