@@ -11,8 +11,7 @@ The admin components have a folder corresponding to a two-character code for eac
 For elements, all language is stored in an app.json file inside the folder for each element. Adding new language here is a matter of editing the app.json file and making new entries for descriptors, instructions, labels, and defaults.
 
 ### I CAN HELP! WHAT NEXT?  
-First we need to get started by creating an issue here on github then working with you in a little more detail on the things mentioned above. If you're comfortable on github already, just start a new issue here:   
-[https://github.com/cashmusic/platform/issues/new](https://github.com/cashmusic/platform/issues/new)
+First we need to get started by creating an issue here on github then working with you in a little more detail on the things mentioned above. If you're comfortable on github already, just start a new issue here:  [https://github.com/cashmusic/platform/issues/new](https://github.com/cashmusic/platform/issues/new)
 
 Please title the issue "Translation: LANGUAGE" — no need to get too involved in the description, but list out what your comfort level is, what you can contribute, and what else would be needed. From there we can create a launguage-specific branch and tech you how forks and pull requests work...all of it.
 
