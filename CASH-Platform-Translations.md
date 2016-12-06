@@ -5,7 +5,7 @@ The nice thing about most platform text is that it exists in external files, whi
 The text files consist of two formats: **[JSON](http://www.secretgeek.net/json_3mins)** and **[Markdown](http://www.markdowntutorial.com/)**. JSON is a text based way to store data, that's really easy to read and to parse. Markdown on the other hand is just a simple way to add styles and links to text, that will then be converted into HTML to display in the browser.
 
 ###Let's get started###
-Since both JSON and Markdown files are plain text, we need to make sure you're using the right kind of editor. It's important because many of the stock text editors that come with operating systems tend to add styles and formatting that will mess up these file and will overall just ruin Christmas.
+Since both JSON and Markdown files are plain text, we need to make sure you're using the right kind of editor. It's important because many of the stock text editors that come with operating systems tend to add styles and formatting that will mess up these files and will overall just ruin Christmas.
 
 A lot of us on the CASH team use [Atom Editor](https://atom.io/). It's free and it does all these things--- and also works on Windows, OSX, and Linux.
 
