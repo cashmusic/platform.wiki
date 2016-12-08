@@ -42,13 +42,13 @@ You can see the translations as what's called a key:value pair. The key is the l
 So what we'd do is:
 
 1. copy the English key:value pair. **Important:** *We recommend to always start with a copy of `en` so we're not playing a game of transliteration telephone, for both key:pairs and also whole directories.*
-![](imgs/20161206-132028.png)
+![](https://s3.amazonaws.com/cashmusic-1-1464201508/20161206-132028.png)
 
 2. add a comma after the last language key:pair (Icelandic in this case)
-![](imgs/20161206-132222.png)
+![](https://s3.amazonaws.com/cashmusic-1-1464201508/20161206-132222.png)
 
 3. paste the English key:pair in after that comma, change the key name to the language code, and get translating!
-![](imgs/20161206-132533.png)
+![](https://s3.amazonaws.com/cashmusic-1-1464201508/20161206-132533.png)
 
 There are other sections of each of these app.json files where you'd do the same thing as above. Scroll through and you'll see sections for `copy` and `options` as well. Remember always though: translate the **value**,  not the _key_. The key is how we map the text on the code level.
 
