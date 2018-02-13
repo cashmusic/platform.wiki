@@ -2,6 +2,8 @@ Hey! You're here probably because you volunteered to write translations for the 
 
 The nice thing about most platform text is that it exists in external files, which makes it super easy for us to create translations, even with minimal technical knowledge of how the files are actually parsed.
 
+One thing that we ask is to please, please not submit machine translations from services like Google Translate, etc. We need real, human translations.
+
 The text files consist of two formats: **[JSON](http://www.secretgeek.net/json_3mins)** and **[Markdown](http://www.markdowntutorial.com/)**. JSON is a text based way to store data, that's really easy to read and to parse. Markdown on the other hand is just a simple way to add styles and links to text, that will then be converted into HTML to display in the browser.
 
 ## Let's get started
