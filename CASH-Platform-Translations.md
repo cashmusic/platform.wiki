@@ -1,4 +1,4 @@
-Hey! You're here probably because you volunteered to write translations for the CASH Platform. Chances are you're pretty awesome. Translations are still a work in progress, but you can currently translate a large chunk of the text displayed on the admin.
+Hey! You're here probably because you volunteered to write translations for the CASH Platform. Chances are you're pretty awesome. Translations are still a work in progress, but you can currently translate a large chunk of the text displayed on the admin, along with help files and element defaults.
 
 The nice thing about most platform text is that it exists in external files, which makes it super easy for us to create translations, even with minimal technical knowledge of how the files are actually parsed.
 
