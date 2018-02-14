@@ -6,6 +6,8 @@ One thing that we ask is to please, please not submit machine translations from 
 
 The text files consist of two formats: **[JSON](http://www.secretgeek.net/json_3mins)** and **[Markdown](http://www.markdowntutorial.com/)**. JSON is a text based way to store data, that's really easy to read and to parse. Markdown on the other hand is just a simple way to add styles and links to text, that will then be converted into HTML to display in the browser.
 
+_Note that we don't need any translations in the base `vendor/` directory; these are all composer dependencies that never get displayed on the platform, and any changes will be destructively lost any time we update them._
+
 ## Let's get started
 Since both JSON and Markdown files are plain text, we need to make sure you're using the right kind of editor. It's important because many of the stock text editors that come with operating systems tend to add styles and formatting that will mess up these files and will overall just ruin Christmas.
 
